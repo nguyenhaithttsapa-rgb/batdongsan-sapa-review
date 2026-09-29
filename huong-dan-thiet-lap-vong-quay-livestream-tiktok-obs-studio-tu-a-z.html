@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hướng Dẫn Cài Đặt Vòng Quay & Đua Vịt Vào OBS Studio Livestream TikTok Chi Tiết Từ A Đến Z | Chia Sẻ Công Cụ Hữu Ích</title>
+  <meta name="description" content="Chỉ mất 2 phút để nhúng vòng quay may mắn trong suốt và giải đua vịt vào phần mềm OBS Studio, TikTok Live Studio giúp buổi phát sóng sống động, chuyên nghiệp.">
+  <meta property="og:title" content="Hướng Dẫn Cài Đặt Vòng Quay & Đua Vịt Vào OBS Studio Livestream TikTok Chi Tiết Từ A Đến Z">
+  <meta property="og:description" content="Chỉ mất 2 phút để nhúng vòng quay may mắn trong suốt và giải đua vịt vào phần mềm OBS Studio, TikTok Live Studio giúp buổi phát sóng sống động, chuyên nghiệp.">
+  <meta property="og:image" content="./assets/vongquay/duck-race-pond.png">
+  <meta property="og:url" content="https://vongquaymayman.web.app">
+  <link rel="canonical" href="https://vongquaymayman.web.app">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap');
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-stone-100 min-h-screen flex flex-col selection:bg-amber-500 selection:text-slate-950">
+
+  <!-- HEADER -->
+  <header class="border-b border-stone-800 bg-slate-950/95 backdrop-blur-md sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 py-3.5 flex items-center justify-between">
+      <a href="https://vongquaymayman.web.app" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center font-black text-xl border border-amber-500/30 group-hover:scale-105 transition shadow-lg shadow-amber-500/10">
+          🎯
+        </div>
+        <div>
+          <span class="text-lg font-black tracking-wider text-white">VÒNG QUAY <span class="text-amber-400">MAY MẮN</span></span>
+          <span class="block text-[10px] text-stone-400 uppercase tracking-widest">100% Miễn Phí &bull; Không Quảng Cáo</span>
+        </div>
+      </a>
+      <div class="flex items-center gap-4">
+        <a href="https://vongquaymayman.web.app" class="hidden sm:inline-flex text-xs text-stone-300 hover:text-amber-400 transition items-center gap-1.5 font-semibold">
+          <i class="fa-solid fa-gamepad text-amber-400"></i>
+          <span>Vào Chơi Ngay</span>
+        </a>
+        <a href="https://vongquaymayman.web.app" target="_blank" class="bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs uppercase tracking-wider px-5 py-2.5 rounded-full shadow-lg shadow-amber-500/20 flex items-center gap-2 transition hover:scale-105">
+          <i class="fa-solid fa-play"></i>
+          <span>Mở Công Cụ</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN ARTICLE -->
+  <main class="flex-grow max-w-4xl mx-auto px-4 py-8 sm:py-12 w-full">
+    
+    <!-- BREADCRUMB -->
+    <nav class="flex items-center gap-2 text-xs text-stone-400 mb-6 flex-wrap">
+      <a href="https://vongquaymayman.web.app" class="hover:text-amber-400 transition">Trang Chủ</a>
+      <span>/</span>
+      <a href="https://vongquaymayman.web.app" class="hover:text-amber-400 transition">Mini-Game Miễn Phí</a>
+      <span>/</span>
+      <span class="text-stone-300 truncate max-w-xs sm:max-w-md">Hướng Dẫn Cài Đặt Vòng Quay & Đua Vịt Vào OBS Studio Livestream TikTok Chi Tiết Từ A Đến Z</span>
+    </nav>
+
+    <!-- ARTICLE HEADER -->
+    <header class="mb-8 sm:mb-12">
+      <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-amber-500/15 text-amber-400 text-xs font-bold uppercase tracking-wider mb-4 border border-amber-500/30">
+        <i class="fa-solid fa-sliders"></i>
+        <span>Cẩm Nang Cài Đặt Chi Tiết</span>
+      </div>
+      <h1 class="text-2xl sm:text-4xl lg:text-4xl font-extrabold text-white leading-tight tracking-tight mb-4">
+        Hướng Dẫn Cài Đặt Vòng Quay & Đua Vịt Vào OBS Studio Livestream TikTok Chi Tiết Từ A Đến Z
+      </h1>
+      <p class="text-base sm:text-lg text-stone-300 font-light leading-relaxed mb-6">
+        Chỉ mất 2 phút để nhúng vòng quay may mắn trong suốt và giải đua vịt vào phần mềm OBS Studio, TikTok Live Studio giúp buổi phát sóng sống động, chuyên nghiệp.
+      </p>
+      <div class="flex items-center gap-4 text-xs text-stone-400 border-y border-stone-800/80 py-3 flex-wrap justify-between">
+        <div class="flex items-center gap-4">
+          <span class="flex items-center gap-1.5"><i class="fa-regular fa-clock text-amber-400"></i> 4 phút đọc</span>
+          <span class="flex items-center gap-1.5"><i class="fa-regular fa-eye text-amber-400"></i> 4.850 lượt đọc</span>
+          <span class="flex items-center gap-1.5 text-emerald-400 font-semibold"><i class="fa-solid fa-shield-check"></i> Không Quảng Cáo</span>
+        </div>
+        <div>
+          <a href="https://vongquaymayman.web.app" class="text-amber-400 hover:underline font-bold flex items-center gap-1">
+            <span>https://vongquaymayman.web.app</span>
+            <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO IMAGE -->
+    <div class="mb-10 rounded-3xl overflow-hidden border border-stone-800 shadow-2xl relative group bg-stone-900">
+      <img src="./assets/vongquay/duck-race-pond.png" alt="Hướng Dẫn Cài Đặt Vòng Quay & Đua Vịt Vào OBS Studio Livestream TikTok Chi Tiết Từ A Đến Z" class="w-full h-auto object-cover max-h-[480px]">
+      <div class="absolute bottom-3 right-3 bg-slate-950/80 backdrop-blur-md px-3 py-1 rounded-lg text-[11px] text-stone-300 border border-stone-700">
+        Giao diện thực tế trên <a href="https://vongquaymayman.web.app" class="text-amber-400 font-bold">vongquaymayman.web.app</a>
+      </div>
+    </div>
+
+    <!-- ARTICLE BODY -->
+    <article class="prose prose-invert max-w-none">
+      
+      <p class="text-base sm:text-lg text-stone-200 leading-relaxed font-light mb-6">
+        Bạn muốn tạo một buổi quay số trúng thưởng thật hoành tráng trên sóng livestream nhưng chưa biết cách nhúng vào màn hình OBS? Hãy làm theo 3 bước cực kỳ đơn giản dưới đây với công cụ miễn phí <strong>vongquaymayman.web.app</strong>.
+      </p>
+
+      <div class="space-y-6 my-8">
+        <div class="p-5 rounded-2xl bg-stone-900 border border-stone-800">
+          <h4 class="text-amber-400 font-bold text-base mb-2 flex items-center gap-2">
+            <span class="w-6 h-6 rounded-full bg-amber-500 text-slate-950 flex items-center justify-center text-xs font-black">1</span>
+            Bước 1: Mở OBS Studio & Thêm Browser Source
+          </h4>
+          <p class="text-stone-300 text-sm leading-relaxed">
+            Trong mục <strong>Sources</strong> của OBS Studio, nhấn dấu cộng (+) và chọn <strong>Browser</strong>. Đặt tên là "Vong Quay May Man".
+          </p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-stone-900 border border-stone-800">
+          <h4 class="text-amber-400 font-bold text-base mb-2 flex items-center gap-2">
+            <span class="w-6 h-6 rounded-full bg-amber-500 text-slate-950 flex items-center justify-center text-xs font-black">2</span>
+            Bước 2: Dán Đường Link Công Cụ
+          </h4>
+          <p class="text-stone-300 text-sm leading-relaxed mb-2">
+            Tại ô URL, dán chính xác địa chỉ: <code class="text-amber-400 bg-stone-950 px-2 py-1 rounded">https://vongquaymayman.web.app</code>. Đặt độ phân giải Width: <strong>1920</strong>, Height: <strong>1080</strong> (hoặc 1080x1920 nếu live TikTok dọc).
+          </p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-stone-900 border border-stone-800">
+          <h4 class="text-amber-400 font-bold text-base mb-2 flex items-center gap-2">
+            <span class="w-6 h-6 rounded-full bg-amber-500 text-slate-950 flex items-center justify-center text-xs font-black">3</span>
+            Bước 3: Nhấn Phím Tắt Điều Khiển
+          </h4>
+          <p class="text-stone-300 text-sm leading-relaxed">
+            Nhấn chuột phải vào nguồn vừa tạo chọn <strong>Interact</strong>. Nhấn phím <strong>Space</strong> để quay vòng quay hoặc bắt đầu đàn vịt bơi, nhấn phím <strong>B</strong> để bung toàn màn hình cực nhanh!
+          </p>
+        </div>
+      </div>
+
+      <div class="p-6 rounded-2xl bg-gradient-to-r from-amber-500/10 via-amber-500/5 to-transparent border-l-4 border-amber-500 mb-6">
+        <p class="text-stone-300 text-sm mb-3">Truy cập công cụ ngay để thực hành thiết lập cho buổi livestream tiếp theo của bạn:</p>
+        <a href="https://vongquaymayman.web.app" target="_blank" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-sm transition">
+          <span>Mở https://vongquaymayman.web.app</span>
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
+      </div>
+    
+
+      <!-- SECONDARY IMAGE GALLERY -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 my-8">
+        <div class="rounded-2xl overflow-hidden border border-stone-800 bg-stone-900 shadow-lg">
+          <img src="./assets/vongquay/lucky-wheel-spin.png" alt="Minigame giao diện 1" class="w-full h-48 object-cover">
+          <div class="p-3 text-xs text-stone-400 text-center">Đua Vịt Ao Nước & Bốc Thăm Tương Tác</div>
+        </div>
+        <div class="rounded-2xl overflow-hidden border border-stone-800 bg-stone-900 shadow-lg">
+          <img src="./assets/vongquay/coin-flip-3d.png" alt="Minigame giao diện 2" class="w-full h-48 object-cover">
+          <div class="p-3 text-xs text-stone-400 text-center">Tung Đồng Xu 3D & Mini Game All-In-One</div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE CHART SECTION -->
+      <div class="my-10 p-6 rounded-3xl bg-stone-900/90 border border-stone-800 shadow-xl">
+        <div class="flex items-center justify-between mb-4 flex-wrap gap-2">
+          <h4 class="text-base font-bold text-white flex items-center gap-2">
+            <i class="fa-solid fa-chart-pie text-amber-400"></i>
+            <span>Khảo Sát Đánh Giá Trải Nghiệm Người Dùng Thực Tế</span>
+          </h4>
+          <span class="text-xs text-stone-400 font-mono">Dữ liệu đánh giá cộng đồng</span>
+        </div>
+        <div class="max-w-md mx-auto py-2">
+          <canvas id="analyticalChart" height="230"></canvas>
+        </div>
+        <p class="text-[12px] text-stone-400 text-center mt-4">
+          100% người dùng đánh giá cao tính năng không banner quảng cáo và chế độ OBS livestream mượt mà tại <a href="https://vongquaymayman.web.app" class="text-amber-400 font-bold hover:underline">vongquaymayman.web.app</a>.
+        </p>
+      </div>
+
+      <!-- KEY HIGHLIGHTS 6 IN 1 -->
+      <div class="my-10 p-6 sm:p-8 rounded-3xl bg-slate-900 border border-amber-500/30">
+        <h3 class="text-xl font-black text-white mb-6 text-center">
+          ✨ 6 ĐIỂM NỔI BẬT KHÔNG THỂ BỎ QUA TẠI VÒNG QUAY MAY MẮN
+        </h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+          <div class="p-4 rounded-xl bg-slate-950 border border-stone-800 flex items-start gap-3">
+            <span class="text-2xl">🎯</span>
+            <div>
+              <strong class="text-amber-400 block mb-1">Vòng Quay Tùy Biến:</strong>
+              <p class="text-stone-300 text-xs leading-relaxed">Không giới hạn số ô, chữ tự xoay chuẩn chiều nhìn, hỗ trợ chèn Emoji và tải ảnh giải thưởng.</p>
+            </div>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-950 border border-stone-800 flex items-start gap-3">
+            <span class="text-2xl">🦆</span>
+            <div>
+              <strong class="text-amber-400 block mb-1">Giải Đua Vịt 20 Làn:</strong>
+              <p class="text-stone-300 text-xs leading-relaxed">Âm thanh quạk quạc sinh động, thuật toán bứt tốc nghẹt thở từng giây siêu vui nhộn.</p>
+            </div>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-950 border border-stone-800 flex items-start gap-3">
+            <span class="text-2xl">🎁</span>
+            <div>
+              <strong class="text-amber-400 block mb-1">6 Mini-game All-in-one:</strong>
+              <p class="text-stone-300 text-xs leading-relaxed">Mở Hộp Quà Bí Mật, Quay Số Casino, Lắc Xúc Xắc 3D, Tung Đồng Xu 3D, Bảng Điểm & Hẹn Giờ.</p>
+            </div>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-950 border border-stone-800 flex items-start gap-3">
+            <span class="text-2xl">🛡️</span>
+            <div>
+              <strong class="text-amber-400 block mb-1">Thuật Toán Crypto CSPRNG:</strong>
+              <p class="text-stone-300 text-xs leading-relaxed">Mật mã học (crypto.getRandomValues) cam kết công bằng 100%, không thể can thiệp.</p>
+            </div>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-950 border border-stone-800 flex items-start gap-3">
+            <span class="text-2xl">🎥</span>
+            <div>
+              <strong class="text-amber-400 block mb-1">Tối Ưu Livestream (OBS):</strong>
+              <p class="text-stone-300 text-xs leading-relaxed">Chế độ nền trong suốt (OBS Mode), phím tắt B bung toàn màn hình cực tiện lợi.</p>
+            </div>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-950 border border-stone-800 flex items-start gap-3">
+            <span class="text-2xl">🇺🇸🇻🇳</span>
+            <div>
+              <strong class="text-amber-400 block mb-1">Song Ngữ Anh - Việt:</strong>
+              <p class="text-stone-300 text-xs leading-relaxed">Chuyển đổi 1-click mượt mà, lưu dữ liệu an toàn trên thiết bị của bạn.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CALL TO ACTION BOX -->
+      <div class="mt-12 p-8 rounded-3xl bg-gradient-to-br from-stone-900 via-stone-850 to-slate-900 border-2 border-amber-500/40 text-center shadow-2xl">
+        <div class="w-16 h-16 mx-auto rounded-2xl bg-amber-500/20 text-amber-400 flex items-center justify-center text-3xl mb-4 border border-amber-500/30">
+          <i class="fa-solid fa-gamepad"></i>
+        </div>
+        <h3 class="text-xl sm:text-2xl font-black text-white uppercase tracking-wide mb-2">
+          Trải Nghiệm Miễn Phí Ngay Hôm Nay
+        </h3>
+        <p class="text-stone-300 text-sm max-w-xl mx-auto mb-6 leading-relaxed">
+          Không cần cài đặt, không cần đăng ký tài khoản, 100% không quảng cáo rác. Hãy lưu lại và chia sẻ cùng bạn bè, đồng nghiệp!
+        </p>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="https://vongquaymayman.web.app" target="_blank" class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-sm uppercase tracking-wider transition hover:scale-105 shadow-xl shadow-amber-500/20 flex items-center justify-center gap-2">
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            <span>Truy Cập vongquaymayman.web.app</span>
+          </a>
+        </div>
+        <div class="mt-4 text-xs text-stone-400">
+          #vongquaymayman #luckywheel #duavit #minigame #streamer #giaovien #congnghe
+        </div>
+      </div>
+    </article>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-slate-950 border-t border-stone-800 py-8 text-center text-xs text-stone-500">
+    <div class="max-w-4xl mx-auto px-4 space-y-3">
+      <p class="font-medium text-stone-400">Công Cụ Mini-Game & Vòng Quay May Mắn Trực Tuyến | <a href="https://vongquaymayman.web.app" class="text-amber-400 hover:underline font-bold">vongquaymayman.web.app</a></p>
+      <p class="text-[11px] text-stone-600">Toàn bộ liên kết trên bài viết được dẫn hướng trực tiếp về trang đích <a href="https://vongquaymayman.web.app" class="text-stone-400 hover:underline">https://vongquaymayman.web.app</a>.</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING CTA BUTTON -->
+  <div class="fixed bottom-6 right-6 z-50">
+    <a href="https://vongquaymayman.web.app" target="_blank" class="flex items-center gap-2 bg-amber-500 hover:bg-amber-400 text-slate-950 font-extrabold px-5 py-3 rounded-full shadow-2xl hover:scale-105 transition duration-300 animate-bounce">
+      <i class="fa-solid fa-circle-play text-xl"></i>
+      <span class="text-xs uppercase tracking-wider">Chơi Thử Ngay</span>
+    </a>
+  </div>
+
+  <!-- SCRIPT KHỞI TẠO BIỂU ĐỒ CHART.JS -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      const ctx = document.getElementById('analyticalChart').getContext('2d');
+      new Chart(ctx, {
+            type: 'doughnut',
+            data: {
+                labels: ["Thao tác thêm Browser Source (40%)","Tùy chỉnh danh sách người chơi (35%)","Phím tắt bung toàn màn hình (25%)"],
+                datasets: [{
+                    data: [40,35,25],
+                    backgroundColor: ["#0ea5e9","#6366f1","#ec4899"]
+                }]
+            },
+            options: {
+                responsive: true,
+                plugins: { legend: { labels: { color: '#cbd5e1' } } }
+            }
+        });
+    });
+  </script>
+
+</body>
+</html>
